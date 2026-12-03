@@ -1,0 +1,17 @@
+{
+  "name": "نشيد الأنشاد — قراءة آبائية",
+  "short_name": "نشيد الأنشاد",
+  "description": "قراءة آبائية في سفر نشيد الأنشاد: النص كامل، وثمانية إصحاحات، وتأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي، ورد الشبهات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6F1",
+  "theme_color": "#6B1E2E",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
