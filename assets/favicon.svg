@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#6B1E2E"/><text x="32" y="44" font-size="34" text-anchor="middle" fill="#C9A24D" font-family="serif">ن</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F0DCA6"/><stop offset=".45" stop-color="#D9B466"/><stop offset="1" stop-color="#B3873A"/>
+    </linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF7F1"/><stop offset="1" stop-color="#E9DCCB"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="28%" cy="12%" r="120%">
+      <stop offset="0" stop-color="#8A2A40"/><stop offset=".38" stop-color="#6B1E2E"/><stop offset=".78" stop-color="#4A1420"/><stop offset="1" stop-color="#3A0F19"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M256 96 C 300 168 336 196 336 252 C 336 306 300 340 256 340 C 212 340 176 306 176 252 C 176 214 200 186 220 150 C 226 180 238 198 248 206 C 250 168 252 126 256 96 Z" fill="url(#g)"/>
+  <path d="M256 196 C 286 240 302 258 302 284 C 302 312 282 326 256 326 C 230 326 210 312 210 284 C 210 262 228 244 242 220 C 244 244 248 256 256 262 C 258 238 257 216 256 196 Z" fill="#7A2438" opacity=".45"/>
+  <path d="M112 348 C 168 322 232 322 256 340 L 256 418 C 232 400 168 400 112 426 Z" fill="url(#p)"/>
+  <path d="M400 348 C 344 322 280 322 256 340 L 256 418 C 280 400 344 400 400 426 Z" fill="url(#p)"/>
+  <path d="M256 340 L 256 418" stroke="#C9A24D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M112 348 C 168 322 232 322 256 340" fill="none" stroke="#C9A24D" stroke-width="6"/>
+  <path d="M400 348 C 344 322 280 322 256 340" fill="none" stroke="#C9A24D" stroke-width="6"/>
+</svg>
