@@ -1,73 +1,229 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>نشيد الأنشاد — قراءة آبائية — أنا لحبيبي وحبيبي لي</title>
-<meta name="description" content="قراءة آبائية في سفر نشيد الأنشاد: النص كامل، وتأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي.">
-<meta name="theme-color" content="#6B1E2E">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="نشيد الأنشاد">
-<meta property="og:title" content="نشيد الأنشاد — قراءة آبائية — أنا لحبيبي وحبيبي لي">
-<meta property="og:description" content="قراءة آبائية في سفر نشيد الأنشاد: النص كامل، وتأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي.">
-<meta property="og:locale" content="ar_EG">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-</head>
-<body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="brand" href="index.html">نشيد <span>الأنشاد</span></a>
-    <button class="burger" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
-    <nav class="nav" id="nav" aria-label="القائمة الرئيسية"><a href="index.html" aria-current="page">الرئيسية</a><a href="chapters.html">الإصحاحات</a><a href="intro.html">المقدمة</a><a href="objections.html">رد الشبهات</a><a href="games.html">ألعاب</a><a href="search.html">بحث</a><a href="favorites.html">المحفوظات</a></nav>
-  </div>
-</header>
-<main id="main">
+<title>أنا لحبيبي وحبيبي لي — نشيد الأنشاد من منظور آخر</title>
+<meta property="og:title" content="أنا لحبيبي وحبيبي لي — قراءة آبائية في نشيد الأنشاد">
+<style>
+:root{--burg:#1E2A4A;--burg2:#141E36;--ivory:#FAF7F0;--gold:#C9A24D;--ink:#23202B;--card:rgba(255,255,255,.72);--shadow:0 10px 30px rgba(30,42,74,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(180deg,var(--burg) 0,#2C3D66 220px,var(--ivory) 480px);color:var(--ink);min-height:100vh}
+a{color:var(--burg);text-decoration:none}
+nav.top{position:sticky;top:0;z-index:50;height:52px;display:flex;align-items:center;gap:6px;padding:0 14px;background:rgba(20,30,54,.85);backdrop-filter:blur(12px);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+nav.top .brand{font-weight:700;color:#fff;margin-inline-end:10px;white-space:nowrap}
+nav.top .links{display:flex;gap:2px;flex-wrap:nowrap;overflow:hidden}
+nav.top .links a{color:#f3e7dd;padding:7px 10px;border-bottom:2px solid transparent;font-size:14px;white-space:nowrap}
+nav.top .links a.active{border-bottom-color:var(--gold);color:#fff}
+nav.top .burger{display:none;background:none;border:0;color:#fff;font-size:22px;cursor:pointer;margin-inline-start:auto}
+@media(max-width:760px){nav.top .links{display:none;position:absolute;top:52px;right:0;left:0;background:rgba(20,30,54,.97);flex-direction:column;padding:8px}nav.top .links.open{display:flex}nav.top .burger{display:block}}
+.wrap{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+.glass{background:var(--card);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.65);border-radius:18px;box-shadow:var(--shadow);padding:20px}
+.hero{text-align:center;color:#fff;background:linear-gradient(160deg,rgba(30,42,74,.94),rgba(20,30,54,.9));border:1px solid rgba(201,162,77,.35)}
+.hero h1{font-size:clamp(28px,6vw,46px);margin:8px 0 4px;font-family:Georgia,serif}
+.hero .cite{color:var(--gold);font-size:15px}
+.hero .sub{opacity:.92;margin-top:8px}
+.btn{display:inline-block;background:var(--burg);color:#fff;border:0;border-radius:999px;padding:9px 18px;cursor:pointer;font-size:15px}
+.btn.gold{background:var(--gold);color:#23180a}.btn.ghost{background:transparent;color:var(--burg);border:1px solid var(--burg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);backdrop-filter:blur(12px);border-radius:16px;box-shadow:var(--shadow);padding:16px;border:1px solid rgba(255,255,255,.6)}
+.card h3{margin:0 0 6px;color:var(--burg)}
+.badge{display:inline-block;background:#e8ddd2;color:#7a6a58;border-radius:999px;padding:2px 10px;font-size:12px}
+.badge.ok{background:#e6efd9;color:#4c6b2f}
+.group{margin:16px 0}
+.verses{font-size:var(--fs,20px);line-height:2.1;font-family:Georgia,serif}
+.verse.hl{background:rgba(201,162,77,.45);border-radius:6px;padding:0 3px}
+details.refl{margin-top:10px;background:rgba(201,162,77,.10);border:1px solid rgba(201,162,77,.4);border-radius:12px;padding:10px 14px}
+details.refl summary{cursor:pointer;color:var(--burg);font-weight:700}
+.src{font-size:13px;color:#6d5c4c;margin-top:6px}
+.progress{position:sticky;top:52px;height:5px;background:rgba(0,0,0,.08);z-index:40}
+.progress i{display:block;height:100%;background:var(--gold);width:0}
+.player{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:rgba(30,42,74,.06);border:1px solid rgba(30,42,74,.15);border-radius:12px;padding:10px 12px;margin:10px 0}
+.player select{padding:6px;border-radius:8px}
+body.dark{background:#1d1512;color:#f0e6da}body.dark .glass,body.dark .card{background:rgba(43,32,28,.85);color:#f0e6da}
+body.sepia{background:#f3e9d2}body.sepia .verses{color:#4a3520}
+.q-opt{display:block;width:100%;text-align:right;margin:6px 0;padding:10px 14px;border-radius:10px;border:1px solid #d8c9b8;background:#fff;cursor:pointer;font-size:16px}
+.q-opt.right{background:#e2efd6;border-color:#7ba05b}.q-opt.wrong{background:#f6dcdc;border-color:#c05b5b}
+table.lb{width:100%;border-collapse:collapse}table.lb td,table.lb th{padding:8px;border-bottom:1px solid #e5d9c8;text-align:right}
+.memgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.memcard{aspect-ratio:1.2;border-radius:10px;background:var(--burg);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:13px;padding:6px;text-align:center}
+.memcard.open{background:#fff;color:var(--ink);border:1px solid var(--gold)}
+.memcard.done{background:#e2efd6;color:#33511f;pointer-events:none}
+input[type=text],textarea{width:100%;padding:9px;border-radius:10px;border:1px solid #d8c9b8;font-family:inherit}
+.small{font-size:13px;color:#776655}.err{background:#fdf3e3;border:1px solid var(--gold);border-radius:12px;padding:14px;text-align:center}
+footer{text-align:center;color:#8a7663;font-size:13px;padding:20px}
+</style></head><body>
 
-<section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">سفر نشيد الأنشاد · في تقليد آباء الكنيسة</p>
-    <h1>أنا لحبيبي وحبيبي لي</h1>
-    <p class="ref">نشيد الأنشاد ٦: ٣</p>
-    <p class="lead">حوار النفس البشرية مع المسيح العريس، كما قرأه الآباء: لغة الحب هنا رمز لسرّ أعمق.</p>
-    <a class="cta" href="#book">ابدأ القراءة ↓</a>
-  </div>
-</section>
-<div class="wrap">
-<section id="book">
-  <h2>إصحاحات السفر</h2>
-  <p class="lead">ثمانية إصحاحات، النص كامل مع تأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي.</p>
-  <div class="grid"><a class="chapter-card" href="read/1.html"><span class="num">الإصحاح 1</span><strong>اجذبني وراءك</strong><span>شوق النفس إلى عريسها · 17 آية</span></a><a class="chapter-card" href="read/2.html"><span class="num">الإصحاح 2</span><strong>السوسنة بين الشوك</strong><span>ظل الحبيب ووليمته · 17 آية</span></a><a class="chapter-card" href="read/3.html"><span class="num">الإصحاح 3</span><strong>طلبتُ من تحبه نفسي</strong><span>البحث في الليل · 11 آية</span></a><a class="chapter-card" href="read/4.html"><span class="num">الإصحاح 4</span><strong>كلكِ جميلة يا حبيبتي</strong><span>جمال النفس المفتداة · 16 آية</span></a><a class="chapter-card" href="read/5.html"><span class="num">الإصحاح 5</span><strong>أنا نائمة وقلبي مستيقظ</strong><span>قرع الحبيب على الباب · 16 آية</span></a><a class="chapter-card" href="read/6.html"><span class="num">الإصحاح 6</span><strong>أنا لحبيبي وحبيبي لي</strong><span>الكنيسة البهية · 13 آية</span></a><a class="chapter-card" href="read/7.html"><span class="num">الإصحاح 7</span><strong>تعالَ يا حبيبي لنخرج إلى الحقل</strong><span>ثمر المحبة · 13 آية</span></a><a class="chapter-card" href="read/8.html"><span class="num">الإصحاح 8</span><strong>المحبة قوية كالموت</strong><span>ختم على القلب · 14 آية</span></a></div>
-</section>
-<section>
-  <div class="card">
-    <h2>ليه الكنيسة بتقرأ السفر روحيًا؟</h2>
-    <p>من القرون الأولى رأى الآباء في نشيد الأنشاد صورة لمحبة المسيح لكنيسته، ولشوق النفس إلى الله. لغة الحب البشري هنا رمز لسرّ أعمق، لا وصف جسدي.</p>
-    <p><a href="intro.html">اقرأ المقدمة ←</a></p>
-  </div>
-</section>
-<section>
-  <div class="card">
-    <h2>رد الشبهات</h2>
-    <p>الاعتراضات اللي بتتثار حول السفر — التعبيرات الحسية، كاتبه، وبعض الألفاظ في آيات بعينها — والردود عليها من موقع د. غالي.</p>
-    <p><a href="objections.html">اقرأ الردود ←</a></p>
-  </div>
-</section>
-<section>
-  <div class="card">
-    <h2>ألعاب للتأمل</h2>
-    <p>أكمل الآية، رتّب الآيات، اعرف الإصحاح، وبطاقات الذاكرة. نتايجك بتتحفظ على جهازك.</p>
-    <p><a href="games.html">ابدأ ←</a></p>
-  </div>
-</section>
-</div>
-</main>
-<footer><div class="wrap">
-  <span>نص الكتاب المقدس: ترجمة سميث-فاندايك (ملكية عامة). التأملات ملخصات بتصرف من مصادرها المذكورة.</span>
-  <span><a href="intro.html#sources">المصادر</a></span>
-</div></footer>
-<script src="assets/app.js" defer></script>
+<nav class="top"><a class="brand" href="#/">نشيد الأنشاد</a><button class="burger" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links" id="navlinks">
+<a href="#/" data-r="">الرئيسية</a><a href="#/account" data-r="account">حسابي</a><a href="#/intro" data-r="intro">المقدمة</a><a href="#/books" data-r="books">الأسفار</a><a href="#/read/1" data-r="read">الإصحاحات</a><a href="#/favorites" data-r="favorites">المفضلة</a><a href="#/games" data-r="games">ألعاب روحية</a><a href="#/apologetics" data-r="apologetics">الرد على الشبهات</a><a href="#/search" data-r="search">بحث</a>
+</div></nav>
+<div class="progress"><i id="pbar"></i></div>
+<main class="wrap" id="app"><div class="glass" style="text-align:center">جارٍ التحميل… إن طال الانتظار تحقق من الاتصال.</div></main>
+<footer>نص الكتاب المقدس: ترجمة سميث–فاندايك (ملكية عامة) · التأملات اقتباسات موثقة من مصادرها المذكورة</footer>
 
-</body>
-</html>
+<script>
+
+const PREVIOUS_HERO_LINE = "نشيد الانشاد من منظور اخر";
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
+let fontSize=store.get('sos_fs',20), mode=store.get('sos_mode','light');
+document.body.className=mode==='light'?'':mode;
+function reflFor(ch,f,t){return DATA.reflections.find(r=>r.chapter===ch&&r.verse_from===f&&r.verse_to===t)}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+/* ---------- views ---------- */
+function home(){app.innerHTML=`
+<div class="glass hero"><div class="small" style="color:#e9d9a6">سفر نشيد الأنشاد · في تقليد آباء الكنيسة</div>
+<h1>أنا لحبيبي وحبيبي لي</h1><div class="cite">نشيد الأنشاد ٦: ٣</div>
+<div class="sub">قراءة آبائية في سفر نشيد الأنشاد: حوار النفس البشرية مع المسيح العريس</div>
+<p><a class="btn gold" href="#/read/1">ابدأ القراءة</a> <a class="btn" href="#/games" style="background:rgba(255,255,255,.15)">ألعاب روحية</a></p></div>
+<h2 style="color:var(--burg)">إصحاحات السفر</h2><div class="grid">
+${[1,2,3,4,5,6,7,8].map(n=>`<div class="card"><h3>الإصحاح ${['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن'][n-1]}</h3><span class="badge ok">متاح الآن</span> <a href="#/read/${n}">اقرأ ←</a></div>`).join('')}</div>
+<div class="grid"><div class="card"><h3>📚 الأسفار</h3><p>نشيد الأنشاد كاملًا + العهد الجديد كله (27 سفرًا) بنص فاندايك.</p><a href="#/books">تصفح الأسفار ←</a></div>
+<div class="card"><h3>🛡 الرد على الشبهات</h3><p>ردود موثقة من مصادر دفاعية معروفة على أشهر الشبهات حول السفر.</p><a href="#/apologetics">اقرأ الردود ←</a></div>
+<div class="card"><h3>🏆 لوحة الترتيب</h3><p>نقاطك وترتيبك بين اللاعبين (على هذا الجهاز حتى ربط قاعدة البيانات).</p><a href="#/leaderboard">شوف ترتيبك ←</a></div></div>`}
+function intro(){app.innerHTML=`<div class="glass"><h2 style="color:var(--burg)">لماذا تقرأ الكنيسة هذا السفر روحيًا؟</h2>
+<p>نشيد الأنشاد في التقليد الآبائي ليس غزلًا حرفيًا، بل أيقونة للحب الإلهي: العريس هو المسيح، والعروس هي الكنيسة والنفس البشرية. بهذا المفتاح قرأه الآباء عبر العصور، وبه نقرأه هنا: تأملات قصيرة موثقة من تفسير أبونا أنطونيوس فكري وتفسير أبونا تادرس يعقوب ملطي، منقولة حرفيًا من مصادرها ومذكور رابطها تحت كل تأمل. السفر كامل الآن بكل إصحاحاته الثمانية، والعهد الجديد كله متاح في قسم الأسفار.</p>
+<p>«أنا لحبيبي وحبيبي لي» (نش 6: 3) هي خلاصة السفر: عهد محبة متبادل لا تطفئه المياه الكثيرة (نش 8: 7).</p>
+<p><a class="btn" href="#/read/1">ابدأ من الإصحاح الأول</a></p></div>`}
+function splitVerses(text){const parts=text.split(/(?=[٠١٢٣٤٥٦٧٨٩])/).map(s=>s.trim()).filter(Boolean);return parts.length?parts:[text]}
+function groupHTML(ch,g,gi){const r=reflFor(ch,g.verse_from,g.verse_to);const favs=store.get('sos_favs',[]);const key=ch+':'+g.verse_from+'-'+g.verse_to;const isFav=favs.includes(key);
+ const notes=store.get('sos_notes',{});const verses=splitVerses(g.verse_text).map((v,i)=>`<span class="verse" data-v="${ch}-${gi}-${i}">${esc(v)}</span>`).join(' ');
+ return `<div class="glass group" id="g${gi}"><div class="small">آيات ${g.verse_from}–${g.verse_to}</div>
+ <p class="verses" style="--fs:${fontSize}px">${verses}</p>
+ ${r?`<details class="refl"><summary>تأمل — من تفسير أبونا ${esc(r.source_name)}</summary><p>«${esc(r.quote)}»</p><div class="src">المصدر: تفسير أبونا ${esc(r.source_name)} — نشيد الأنشاد ${ch}: ${g.verse_from}–${g.verse_to} · <a href="${r.source_url}" target="_blank" rel="noopener">رابط المصدر</a></div></details>`:'<div class="src">تأمل هذا المقطع قيد المراجعة.</div>'}
+ <p><button class="btn ghost" onclick="toggleFav('${key}')">${isFav?'★ في المفضلة':'☆ أضف للمفضلة'}</button></p>
+ <textarea placeholder="ملحوظة خاصة بك على هذا المقطع (تُحفظ على جهازك فقط)" oninput="saveNote('${key}',this.value)">${esc(notes[key]||'')}</textarea></div>`}
+function toggleFav(k){let f=store.get('sos_favs',[]);f=f.includes(k)?f.filter(x=>x!==k):[...f,k];store.set('sos_favs',f);route()}
+function saveNote(k,v){const n=store.get('sos_notes',{});n[k]=v;store.set('sos_notes',n)}
+function read(ch){const groups=DATA.chapters[ch];if(!groups){app.innerHTML='<div class="err">هذا الإصحاح قيد الإعداد حاليًا.</div>';return}
+ app.innerHTML=`<h2 style="color:#fff;text-shadow:0 1px 8px rgba(20,30,54,.5)">نشيد الأنشاد — الإصحاح ${['','الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن'][ch]}</h2>
+ <div class="glass">
+ <div><button class="btn ghost" onclick="chFont(2)">A+</button> <button class="btn ghost" onclick="chFont(-2)">A−</button>
+ <button class="btn ghost" onclick="setMode('light')">فاتح</button> <button class="btn ghost" onclick="setMode('dark')">داكن</button> <button class="btn ghost" onclick="setMode('sepia')">سيبيا</button>
+ ${ch<8?`<a class="btn" href="#/read/${ch+1}">الإصحاح التالي ←</a>`:''} ${ch>1?`<a class="btn ghost" href="#/read/${ch-1}">→ السابق</a>`:''}</div></div>
+ ${groups.map((g,i)=>groupHTML(ch,g,i)).join('')}
+ <div class="glass"><h3>المراجع</h3><p class="small">النص: ترجمة سميث–فاندايك (ملكية عامة). التأملات: اقتباسات حرفية قصيرة من تفسير أبونا أنطونيوس فكري (st-takla.org) وتفسير القمص تادرس يعقوب ملطي (coptic-treasures.com) — روابط المصادر تحت كل تأمل.</p></div>`;
+ window.onscroll=()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;$('#pbar').style.width=p+'%'}}
+function chFont(d){fontSize=Math.min(30,Math.max(14,fontSize+d));store.set('sos_fs',fontSize);route()}
+function setMode(m){mode=m;store.set('sos_mode',m);document.body.className=m==='light'?'':m;route()}
+function favorites(){const favs=store.get('sos_favs',[]);const notes=store.get('sos_notes',{});
+ if(!favs.length){app.innerHTML='<div class="glass">لا توجد مقاطع مفضلة بعد.</div>';return}
+ app.innerHTML='<h2 style="color:var(--burg)">المفضلة والملحوظات</h2>'+favs.map(k=>{const[ch,range]=k.split(':');const[a,b]=range.split('-').map(Number);const g=(DATA.chapters[ch]||[]).find(x=>x.verse_from===a&&x.verse_to===b);if(!g)return'';return `<div class="glass group"><div class="small">نشيد ${ch}: ${a}–${b}</div><p class="verses">${esc(g.verse_text)}</p>${notes[k]?`<p>📝 ${esc(notes[k])}</p>`:''}<a href="#/read/${ch}">افتح في الإصحاح ←</a></div>`}).join('')}
+function apologetics(){const A=DATA.apologetics;app.innerHTML=`<div class="glass"><h2 style="color:var(--burg)">${esc(A.page_title)}</h2><p>${esc(A.intro)}</p></div>`+A.items.map(i=>`<div class="glass group"><h3 style="color:var(--burg)">الشبهة: ${esc(i.claim)}</h3><p>${esc(i.response_summary)}</p>${i.verbatim_quote?`<p>اقتباس من المصدر: «${esc(i.verbatim_quote)}»</p>`:''}${i.bible_support?`<p class="small">شواهد: ${esc(i.bible_support)}</p>`:''}<div class="src">المصدر: ${esc(i.source_name)} · <a href="${i.source_url}" target="_blank" rel="noopener">رابط المصدر</a></div></div>`).join('')+`<div class="glass"><p class="small">${esc(A.notes)}</p></div>`}
+function books(){app.innerHTML=`<h2 style="color:#fff;text-shadow:0 1px 8px rgba(20,30,54,.5)">أسفار الكتاب المقدس</h2>
+<input type="text" placeholder="ابحث عن سفر…" oninput="document.querySelectorAll('.bk').forEach(c=>c.style.display=c.dataset.n.includes(this.value)?'':'none')">
+<h3 style="color:var(--burg)">سفر نشيد الأنشاد</h3><div class="grid"><div class="card bk" data-n="نشيد الأنشاد"><h3>نشيد الأنشاد</h3><span class="badge ok">8 إصحاحات كاملة مع تأملات موثقة</span> <a href="#/read/1">اقرأ ←</a></div></div>
+<h3 style="color:var(--burg)">العهد الجديد — 27 سفرًا</h3><div class="grid">
+${DATA.nt_books.map(b=>`<div class="card bk" data-n="${b.name}"><h3>${b.name}</h3><span class="badge ok">${b.chapters} إصحاحًا</span> <a href="#/book/${b.code}">تصفح ←</a></div>`).join('')}</div>
+<p class="glass small">نص العهد الجديد كاملًا بترجمة سميث–فاندايك (ملكية عامة)، يُحمَّل كل سفر عند فتحه فقط. تأملات العهد الجديد تُضاف تباعًا من المصادر الموثقة نفسها.</p>`}
+function bookPage(code){const b=DATA.nt_books.find(x=>x.code===code);if(!b){home();return}
+ app.innerHTML=`<h2 style="color:#fff;text-shadow:0 1px 8px rgba(20,30,54,.5)">${b.name}</h2><div class="glass"><p>اختر الإصحاح:</p><div style="display:flex;flex-wrap:wrap;gap:8px">${Array.from({length:b.chapters},(_,i)=>`<a class="btn ghost" href="#/nt/${code}/${i+1}">${i+1}</a>`).join('')}</div></div>`}
+async function ntRead(code,ch){const b=DATA.nt_books.find(x=>x.code===code);app.innerHTML='<div class="glass" style="text-align:center">جارٍ تحميل النص…</div>';
+ try{const r=await fetch('data/nt/'+code+'.json');const d=await r.json();const verses=d.chapters[ch]||[];
+ app.innerHTML=`<h2 style="color:#fff;text-shadow:0 1px 8px rgba(20,30,54,.5)">${b.name} — إصحاح ${ch}</h2>
+ <div class="glass"><div><button class="btn ghost" onclick="chFont(2)">A+</button> <button class="btn ghost" onclick="chFont(-2)">A−</button>
+ <button class="btn ghost" onclick="setMode('light')">فاتح</button> <button class="btn ghost" onclick="setMode('dark')">داكن</button> <button class="btn ghost" onclick="setMode('sepia')">سيبيا</button>
+ ${ch<b.chapters?`<a class="btn" href="#/nt/${code}/${ch+1}">التالي ←</a>`:''} ${ch>1?`<a class="btn ghost" href="#/nt/${code}/${ch-1}">→ السابق</a>`:''} <a class="btn ghost" href="#/book/${code}">كل الإصحاحات</a></div>
+ <p class="verses" style="--fs:${fontSize}px">${verses.map((v,i)=>`<span class="verse"><sup style="color:var(--gold)">${i+1}</sup> ${esc(v)} </span>`).join('')}</p>
+ <p class="small">ترجمة سميث–فاندايك (ملكية عامة).</p></div>`;
+ window.onscroll=()=>{const h2=document.documentElement;const p2=h2.scrollTop/(h2.scrollHeight-h2.clientHeight)*100;$('#pbar').style.width=p2+'%'}
+ }catch(e){app.innerHTML='<div class="err">حدث بطء في التحميل — تحقق من الاتصال وحاول مرة أخرى. <button class="btn" onclick="route()">إعادة المحاولة</button></div>'}}
+function account(){const name=store.get('sos_name','');const pts=store.get('sos_points',0);app.innerHTML=`<div class="glass"><h2 style="color:var(--burg)">حسابي</h2>
+<label>اسم العرض (يظهر في لوحة الترتيب)</label><input type="text" id="nm" value="${esc(name)}" placeholder="اكتب اسمك"><p><button class="btn" onclick="store.set('sos_name',document.getElementById('nm').value);route()">حفظ</button></p>
+<p>نقاطي الكلية: <strong>${pts}</strong></p><p><a class="btn gold" href="#/leaderboard">لوحة الترتيب</a> <a class="btn ghost" href="#/favorites">مفضلتي وملحوظاتي</a></p>
+<p class="small">الحساب محلي على هذا الجهاز حاليًا (بلا كلمة سر) لحفظ التقدم والنقاط، ويُربط بقاعدة بيانات عند تفعيل الخادم.</p></div>`}
+function addScore(game,pts){const name=store.get('sos_name','زائر');const total=store.get('sos_points',0)+pts;store.set('sos_points',total);
+ const board=store.get('sos_board',[]);board.push({name,game,pts,ts:Date.now()});store.set('sos_board',board)}
+function leaderboard(){const board=store.get('sos_board',[]);const myName=store.get('sos_name','زائر');
+ const agg=(list)=>{const m={};list.forEach(e=>m[e.name]=(m[e.name]||0)+e.pts);return Object.entries(m).map(([name,pts])=>({name,pts})).sort((a,b)=>b.pts-a.pts)};
+ const week=Date.now()-7*24*3600*1000;const all=agg(board),wk=agg(board.filter(e=>e.ts>=week));
+ const myRank=l=>{const i=l.findIndex(e=>e.name===myName);return i<0?'—':(i+1)};
+ const tab=store.get('sos_lb_tab','all');const list=tab==='week'?wk:all;
+ app.innerHTML=`<div class="glass" style="text-align:center"><h2 style="color:var(--burg)">🏆 ترتيبك</h2><p>أنت <strong>${esc(myName)}</strong> — المركز <strong>${myRank(list)}</strong> بمجموع <strong>${store.get('sos_points',0)}</strong> نقطة (${tab==='week'?'هذا الأسبوع':'كل الأوقات'})</p>
+ <p><button class="btn ${tab==='all'?'gold':'ghost'}" onclick="store.set('sos_lb_tab','all');route()">كل الأوقات</button> <button class="btn ${tab==='week'?'gold':'ghost'}" onclick="store.set('sos_lb_tab','week');route()">الأسبوعي</button></p></div>
+ <div class="glass"><table class="lb"><tr><th>#</th><th>الاسم</th><th>النقاط</th></tr>${list.map((e,i)=>`<tr${e.name===myName?' style="background:rgba(201,162,77,.18)"':''}><td>${i+1}</td><td>${esc(e.name)}</td><td>${e.pts}</td></tr>`).join('')||'<tr><td colspan="3">لا توجد نتائج بعد — العب أول لعبة!</td></tr>'}</table>
+ <p class="small">تُحفظ نتيجة كل لعبة مرة واحدة عند انتهائها (لا تُكتب مع كل ضغطة). الترتيب الحالي على هذا الجهاز؛ عند ربط قاعدة بيانات بخادم سيصبح الترتيب بين كل المستخدمين بنفس الشكل.</p></div>`}
+/* ---------- games ---------- */
+const QUIZ=[
+{q:"من القائل: «ليقبلني بقبلات فمه»؟",o:["العروس","العريس","بنات أورشليم"],a:0,ex:"العروس تفتتح السفر بأشواقها لعريسها (نش 1: 2)."},
+{q:"«أنا سوداء وجميلة» — بماذا شبّهت العروس نفسها؟",o:["بخيام قيدار","بسوسنة الأودية","بحمامة"],a:0,ex:"نش 1: 5 — كخيام قيدار، كشقق سليمان."},
+{q:"في نش 1، أين يرعى الحبيب قطيعه وقت الظهيرة؟",o:["لا يُذكر مكان بعينه، تسأل هي عنه","في بيت الخمر","على الجبال"],a:0,ex:"«أخبرني يا من تحبه نفسي، أين ترعى، أين تربض عند الظهيرة» (نش 1: 7)."},
+{q:"«أنا نرجس شارون» — من المتكلم؟",o:["العريس عن نفسه","العروس","سليمان النبي"],a:0,ex:"نش 2: 1 — العريس يعلن عن نفسه لعروسه."},
+{q:"«كالسوسنة بين الشوك» — وصف لمن؟",o:["للحبيبة بين البنات","للعريس","لبنات أورشليم"],a:0,ex:"نش 2: 2."},
+{q:"ما «علم» بيت الخمر في نش 2: 4؟",o:["محبة","خمر","راية حرب"],a:0,ex:"«أدخلني إلى بيت الخمر، وعلمه فوقي محبة»."},
+{q:"«صوت حبيبي، هوذا آتٍ…» — كيف يأتي؟",o:["طافرًا على الجبال، قافزًا على التلال","في مركبة","ماشيًا بهدوء"],a:0,ex:"نش 2: 8."},
+{q:"متى يقول العريس «قومي يا حبيبتي وتعالي» في نش 2؟",o:["بعد أن مضى الشتاء وظهرت الزهور","في الشتاء","قبل الخلق"],a:0,ex:"نش 2: 11-13 — الشتاء قد مضى والمطر مرّ وزال."}];
+const FILL=[
+{v:"لِيُقَبِّلْنِي بِقُبْلاَتِ فَمِهِ، لأَنَّ ____ أَطْيَبُ مِنَ الْخَمْرِ",o:["حُبَّكَ","صَوْتَكَ","اسْمَكَ"],a:0,ref:"نش 1: 2"},
+{v:"اِسْمُكَ ____ مُهْرَاقٌ، لِذلِكَ أَحَبَّتْكَ الْعَذَارَى",o:["دُهْنٌ","عِطْرٌ","مَاءٌ"],a:0,ref:"نش 1: 3"},
+{v:"أَنَا ____ شَارُونَ، سَوْسَنَةُ الأَوْدِيَةِ",o:["نَرْجِسُ","وَرْدَةُ","زَهْرَةُ"],a:0,ref:"نش 2: 1"},
+{v:"أَدْخَلَنِي إِلَى بَيْتِ الْخَمْرِ، وَعَلَمُهُ فَوْقِي ____",o:["مَحَبَّةٌ","نُورٌ","سَلاَمٌ"],a:0,ref:"نش 2: 4"},
+{v:"فَإِنِّي ____ حُبًّا",o:["مَرِيضَةٌ","فَرِحَةٌ","قَوِيَّةٌ"],a:0,ref:"نش 2: 5"},
+{v:"حَبِيبِي لِي وَأَنَا لَهُ، الرَّاعِي بَيْنَ ____",o:["السَّوْسَنِ","الشَّوْكِ","الأَشْجَارِ"],a:0,ref:"نش 2: 16"}];
+const TF=[
+{s:"نشيد الأنشاد 8 إصحاحات.",t:true,ex:"السفر 8 إصحاحات فعلًا."},
+{s:"الكنيسة تقرأ السفر حرفيًا كغزل بشري فقط.",t:false,ex:"الكنيسة تقرأه رمزيًا: المسيح والعروس (الكنيسة/النفس)."},
+{s:"«أنا لحبيبي وحبيبي لي» في الإصحاح السادس.",t:true,ex:"نش 6: 3."},
+{s:"بيت الخمر وعلمه محبة في إصحاح 1.",t:false,ex:"في نش 2: 4."},
+{s:"تادرس يعقوب ملطي له تفسير مشهور لنشيد الأنشاد.",t:true,ex:"نعم، ومنه تأملات هذا الموقع الموثقة."},
+{s:"السفر يذكر اسم الله صراحة في كل إصحاح.",t:false,ex:"السفر لا يذكر اسم الله صراحة إلا إشارة محتملة في 8: 6 «لهيب الرب»."}];
+const WHO=[
+{v:"«ليقبلني بقبلات فمه»",o:["العروس","العريس","بنات أورشليم"],a:0,ref:"نش 1: 2"},
+{v:"«أنا نرجس شارون، سوسنة الأودية»",o:["العريس","العروس","الجوقة"],a:0,ref:"نش 2: 1"},
+{v:"«كالسوسنة بين الشوك كذلك حبيبتي بين البنات»",o:["العريس","العروس","بنات أورشليم"],a:0,ref:"نش 2: 2"},
+{v:"«قومي يا حبيبتي، يا جميلتي وتعالي»",o:["العريس","العروس","أم العروس"],a:0,ref:"نش 2: 10"},
+{v:"«حبيبي لي وأنا له»",o:["العروس","العريس","الجوقة"],a:0,ref:"نش 2: 16"},
+{v:"«خذوا لنا الثعالب، الثعالب الصغار المفسدة الكروم»",o:["العريس (والعروس معه)","بنات أورشليم","الحراس"],a:0,ref:"نش 2: 15"}];
+let G=null;
+function gamesHome(){app.innerHTML=`<h2 style="color:#fff;text-shadow:0 1px 8px rgba(20,30,54,.5)">ألعاب روحية</h2><div class="grid">
+${[['quiz','اختبر نفسك','8 أسئلة من إصحاحي 1 و2 مع شرح وشاهد'],['fill','أكمل الآية','6 آيات فيها كلمة ناقصة'],['tf','صح أم خطأ','6 عبارات عن السفر وقراءته الآبائية'],['who','مين قال؟','6 آيات — خمّن القائل'],['order','رتّب الآيات','رتّب آيات نش 2: 1-3 بالترتيب الصحيح'],['memory','كروت الذاكرة','طابق الآية مع شاهدها']].map(g=>`<div class="card"><h3>${g[1]}</h3><p>${g[2]}</p><button class="btn" onclick="startGame('${g[0]}')">ابدأ ←</button></div>`).join('')}</div>
+<p class="glass small">أفضل نتائجك تُحفظ على جهازك، ونتيجتك تُضاف للوحة الترتيب عند انتهاء كل لعبة.</p>`}
+function startGame(kind){ if(kind==='order')return gameOrder(); if(kind==='memory')return gameMemory();
+ const set=kind==='quiz'?QUIZ:kind==='fill'?FILL:WHO; G={kind,set: kind==='tf'?TF:set,i:0,score:0}; renderQ()}
+function renderQ(){const it=G.set[G.i];const total=G.set.length;
+ if(G.i>=total){addScore(G.kind,G.score);app.innerHTML=`<div class="glass" style="text-align:center"><h2>انتهت اللعبة 🎉</h2><p>نتيجتك: ${G.score} من ${total}</p><p><button class="btn" onclick="gamesHome()">كل الألعاب</button> <a class="btn gold" href="#/leaderboard">لوحة الترتيب</a></p></div>`;return}
+ let body=''; if(G.kind==='tf'){body=`<h3>${esc(it.s)}</h3>`} else if(G.kind==='fill'){body=`<h3>${esc(it.v)}</h3>`} else {body=`<h3>${esc(it.q||it.v)}</h3>`}
+ const opts=G.kind==='tf'?['صح','خطأ']:(it.o||[]); const correct=G.kind==='tf'?(it.t?0:1):it.a;
+ app.innerHTML=`<div class="glass"><div class="small">سؤال ${G.i+1} من ${total} · النقاط: ${G.score}</div>${body}
+ ${opts.map((o,oi)=>`<button class="q-opt" onclick="answer(this,${oi},${correct})">${esc(o)}</button>`).join('')}
+ <div id="fb"></div></div>`}
+function answer(btn,oi,correct){const it=G.set[G.i];const ok=oi===correct;if(ok)G.score++;
+ document.querySelectorAll('.q-opt').forEach(b=>b.disabled=true);btn.classList.add(ok?'right':'wrong');
+ $('#fb').innerHTML=`<p>${ok?'✅ صح!':'❌ الإجابة الصحيحة مظللة بالأخضر.'}</p><p class="small">${esc(it.ex||it.ref||'')}</p><button class="btn" onclick="G.i++;renderQ()">التالي ←</button>`;
+ document.querySelectorAll('.q-opt')[correct].classList.add('right')}
+function gameOrder(){const verses=splitVerses(DATA.chapters[2][0].verse_text);const shuffled=[...verses].sort(()=>Math.random()-.5);let picked=[];
+ window._ord={verses,shuffled,picked};
+ app.innerHTML=`<div class="glass"><h3>رتّب آيات نشيد 2: 1–3</h3><p class="small">دوس على الآيات بالترتيب الصحيح.</p><div id="ord">${shuffled.map((v,i)=>`<button class="q-opt" onclick="ordPick(this,${i})">${esc(v)}</button>`).join('')}</div><div id="ordfb"></div></div>`}
+function ordPick(btn,i){const o=window._ord;const expect=o.verses[o.picked.length];const got=o.shuffled[i];
+ if(got===expect){o.picked.push(got);btn.classList.add('right');btn.disabled=true;
+  if(o.picked.length===o.verses.length){addScore('order',o.verses.length);$('#ordfb').innerHTML='<p>✅ ترتيب صحيح كامل! سجلت '+o.verses.length+' نقاط.</p><button class="btn" onclick="gamesHome()">كل الألعاب</button>'}}
+ else{btn.classList.add('wrong');$('#ordfb').innerHTML='<p>❌ مش دي الآية اللي جاية — راجع الترتيب وحاول تاني.</p>'}}
+function gameMemory(){const pairs=[['أنا نرجس شارون','نش 2: 1'],['حبيبي لي وأنا له','نش 2: 16'],['اسمك دهن مهراق','نش 1: 3'],['أنا سوداء وجميلة','نش 1: 5'],['علمه فوقي محبة','نش 2: 4'],['الشتاء قد مضى','نش 2: 11']];
+ const cards=[];pairs.forEach((p,i)=>{cards.push({t:p[0],k:i});cards.push({t:p[1],k:i})});cards.sort(()=>Math.random()-.5);
+ window._mem={open:[],done:0,total:pairs.length};
+ app.innerHTML=`<div class="glass"><h3>كروت الذاكرة</h3><p class="small">طابق كل آية مع شاهدها.</p><div class="memgrid">${cards.map((c,i)=>`<div class="memcard" data-k="${c.k}" onclick="memFlip(this)"><span style="display:none">${esc(c.t)}</span>✦</div>`).join('')}</div><div id="memfb"></div></div>`}
+function memFlip(el){if(el.classList.contains('open')||el.classList.contains('done'))return;const m=window._mem;
+ el.classList.add('open');el.querySelector('span').style.display='block';m.open.push(el);
+ if(m.open.length===2){const[a,b]=m.open;m.open=[];
+  if(a.dataset.k===b.dataset.k){a.classList.add('done');b.classList.add('done');m.done++;
+   if(m.done===m.total){addScore('memory',m.total);$('#memfb').innerHTML='<p>✅ خلصت كل المطابقات! سجلت '+m.total+' نقاط.</p><button class="btn" onclick="gamesHome()">كل الألعاب</button>'}}
+  else setTimeout(()=>{a.classList.remove('open');b.classList.remove('open');a.querySelector('span').style.display='none';b.querySelector('span').style.display='none'},900)}}
+function search(){app.innerHTML=`<div class="glass"><h2 style="color:var(--burg)">بحث</h2><input type="text" id="sq" placeholder="ابحث في نصوص الإصحاحين والتأملات…" oninput="doSearch(this.value)"><div id="sres"></div></div>`}
+function doSearch(q){const res=[];if(q.trim().length<2){$('#sres').innerHTML='';return}
+ [1,2].forEach(ch=>DATA.chapters[ch].forEach(g=>{if(g.verse_text.includes(q))res.push(`<div class="card"><strong>نشيد ${ch}: ${g.verse_from}–${g.verse_to}</strong><p>${esc(g.verse_text)}</p><a href="#/read/${ch}">افتح ←</a></div>`)}));
+ DATA.reflections.forEach(r=>{if(r.quote.includes(q))res.push(`<div class="card"><strong>تأمل — نشيد ${r.chapter}: ${r.verse_from}–${r.verse_to}</strong><p>«${esc(r.quote)}» — ${esc(r.source_name)}</p></div>`)});
+ $('#sres').innerHTML=res.join('')||'<p class="small">لا نتائج.</p>'}
+/* ---------- router ---------- */
+function route(){const h=location.hash.replace(/^#\//,'');const seg=h.split('/');const r=seg[0];
+ document.querySelectorAll('#navlinks a').forEach(a=>a.classList.toggle('active',a.dataset.r===r||(r===''&&a.dataset.r==='')));
+ $('#pbar').style.width='0';window.onscroll=null;
+ if(r==='' )home(); else if(r==='intro')intro(); else if(r==='read')read(parseInt(seg[1]||'1')); else if(r==='favorites')favorites();
+ else if(r==='apologetics')apologetics(); else if(r==='books')books(); else if(r==='account')account();
+ else if(r==='leaderboard')leaderboard(); else if(r==='games')gamesHome(); else if(r==='search')search();
+ else if(r==='book')bookPage(seg[1]); else if(r==='nt')ntRead(seg[1],parseInt(seg[2]||'1'));
+ else home(); window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+let DATA=null;
+fetch('data/song.json').then(r=>r.json()).then(d=>{DATA=d;route()}).catch(()=>{app.innerHTML='<div class="err">جارٍ التحميل… إن طال الانتظار تحقق من الاتصال ثم أعد المحاولة. <button class="btn" onclick="location.reload()">إعادة المحاولة</button></div>'});
+</script>
+</body></html>
