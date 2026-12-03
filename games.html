@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألعاب روحية — نشيد الأنشاد</title>
+<meta name="description" content="قراءة آبائية في سفر نشيد الأنشاد: النص كامل، وتأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي.">
+<meta name="theme-color" content="#6B1E2E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="نشيد الأنشاد">
+<meta property="og:title" content="ألعاب روحية — نشيد الأنشاد">
+<meta property="og:description" content="قراءة آبائية في سفر نشيد الأنشاد: النص كامل، وتأملات من تفسير القمص أنطونيوس فكري والقمص تادرس يعقوب ملطي.">
+<meta property="og:locale" content="ar_EG">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">نشيد <span>الأنشاد</span></a>
+    <button class="burger" aria-label="القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="القائمة الرئيسية"><a href="index.html">الرئيسية</a><a href="chapters.html">الإصحاحات</a><a href="intro.html">المقدمة</a><a href="objections.html">رد الشبهات</a><a href="games.html" aria-current="page">ألعاب</a><a href="search.html">بحث</a><a href="favorites.html">المحفوظات</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+<h2>ألعاب روحية</h2>
+<p class="lead">من نص السفر نفسه. نتايجك بتتحفظ على جهازك، والمتصدرين بين الناس محتاجين حساب ولسه مش موجود.</p>
+<div class="card" style="margin-bottom:16px">
+  <h3>نتايجك</h3>
+  <p class="score">أفضل نتيجة في أكمل الآية: <b data-best="complete">0</b> / 8 ·
+  أي إصحاح: <b data-best="chapter">0</b> / 8 ·
+  ترتيب الآيات: <b data-best="order">0</b> ·
+  الذاكرة: <b data-best="memory">0</b></p>
+</div>
+<div id="games">
+  <div class="game" id="g-complete"><h3>أكمل الآية</h3><p class="score">اختار الكلمة الناقصة.</p>
+    <div class="q"></div><div class="opts"></div><div class="fb"></div><div class="score" style="margin-top:8px"></div></div>
+  <div class="game" id="g-order"><h3>رتّب الآيات</h3><p class="score">دوس على الآيات بالترتيب الصح.</p>
+    <div class="q"></div><div class="opts"></div><div class="fb"></div></div>
+  <div class="game" id="g-chapter"><h3>أي إصحاح؟</h3><p class="score">الآية دي من أنهي إصحاح؟</p>
+    <div class="q"></div><div class="opts"></div><div class="fb"></div><div class="score" style="margin-top:8px"></div></div>
+  <div class="game" id="g-memory"><h3>بطاقات الذاكرة</h3><p class="score">اقلب بطاقتين: آية ومرجعها.</p>
+    <div class="opts" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"></div><div class="fb"></div></div>
+</div>
+</div>
+</main>
+<footer><div class="wrap">
+  <span>نص الكتاب المقدس: ترجمة سميث-فاندايك (ملكية عامة). التأملات ملخصات بتصرف من مصادرها المذكورة.</span>
+  <span><a href="intro.html#sources">المصادر</a></span>
+</div></footer>
+<script src="assets/app.js" defer></script>
+<script src="assets/games.js" defer></script>
+</body>
+</html>
